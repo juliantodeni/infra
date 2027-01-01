@@ -5,7 +5,7 @@ name: goapp
 
 image:
   repository: denyyulianto/test-deni
-  tag: "latest"
+  tag: "sha-426c1c12cae57fd588a9114d1408182ead1396f3"
   pullPolicy: Always
 
 service:
